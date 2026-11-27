@@ -1,0 +1,12 @@
+data/
+data_av/
+*_extracted/
+*.zip
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.pt
+*.pth
+*.joblib
+*.pdf

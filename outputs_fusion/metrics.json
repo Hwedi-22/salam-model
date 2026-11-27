@@ -1,0 +1,12 @@
+{
+  "total_pairs": 1600,
+  "cv_5fold_mean_accuracy": 0.9531,
+  "cv_5fold_std_accuracy": 0.0135,
+  "cv_5fold_mean_f1": 0.9531,
+  "stratified_val_samples": 320,
+  "stratified_val_loss": 0.1453,
+  "stratified_val_accuracy": 0.9437,
+  "stratified_val_precision": 0.9551,
+  "stratified_val_recall": 0.9313,
+  "stratified_val_f1": 0.943
+}
